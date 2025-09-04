@@ -1,0 +1,72 @@
+/* Fonte base */
+body {
+  background-color: #fdfdfd;
+  color: #333;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+/* Abas */
+.nav-tabs .nav-link.active {
+  background-color: #0d6efd !important;
+  color: #fff !important;
+}
+.nav-tabs .nav-link {
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+/* Promoções */
+.promo-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.promo-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Cards de Sabores */
+.flavor-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+.flavor-card:hover {
+  transform: translateY(-5px);
+}
+.flavor-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin: 20px auto 0;
+  display: block;
+}
+.flavor-card .card-body {
+  padding: 10px;
+}
+.flavor-card label {
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+  .promo-img {
+    height: 150px;
+  }
+  .flavor-img {
+    width: 80px;
+    height: 80px;
+  }
+}
